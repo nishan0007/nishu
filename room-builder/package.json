@@ -1,0 +1,7 @@
+{
+  "name": "ultra-ganesh-room-builder",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "esbuild src/main.js --bundle --format=esm --minify --target=es2021 --outfile=../room.js && esbuild src/room.css --minify --outfile=../room.css" },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "^0.180.0" }
+}
